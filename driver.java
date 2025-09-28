@@ -3,9 +3,11 @@ public class driver {
 	public static void main(String [] args) {
 		Polynomial p = new Polynomial();
 		System.out.println(p.evaluate(3));
-		double [] c1 = {6,0,0,5};
+		double [] c1 = {6,-2,5};
+		int[] e1 = {0,1,3};
 		Polynomial p1 = new Polynomial(c1);
-		double [] c2 = {0,-2,0,0,-9};
+		double [] c2 = {5,-3,7};
+		int[] e1 = {0,2,8};
 		Polynomial p2 = new Polynomial(c2);
 		Polynomial s = p1.add(p2);
 		System.out.println("s(0.1) = " + s.evaluate(0.1));
